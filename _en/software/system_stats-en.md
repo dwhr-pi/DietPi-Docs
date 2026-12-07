@@ -1,5 +1,13 @@
 # System Stats & Management
 
+## Recent DietPi changes
+
+- [Uptime Kuma](https://dietpi.com/docs/software/system_stats/#uptime-kuma) monitors services and websites and can send alerts when a check fails.
+- [SolidPing](https://dietpi.com/docs/software/system_stats/#solidping) adds self-hosted uptime monitoring, status pages and alerts in v10.9. Its software ID is `solidping`.
+- [Podman](https://dietpi.com/docs/software/system_stats/#podman) is a daemonless container engine. DietPi v10.9 adds it under the ID `podman`. DietPi stores images and containers in `/mnt/dietpi_userdata/podman-data` and sends logs to the systemd journal. Use Quadlet for containers managed by systemd.
+
+[Current DietPi documentation](https://dietpi.com/docs/software/system_stats/)
+
 ## Overview
 
 - [**DietPi-Dashboard - Official lightweight standalone DietPi web interface**](#dietpi-dashboard)

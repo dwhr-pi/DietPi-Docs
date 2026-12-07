@@ -3,6 +3,15 @@ description: Guides about the basic DietPi tools
 ---
 # DietPi Tools
 
+## Recent DietPi changes
+
+- [DietPi-Display](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-display) configures console modes and rotation through KMS/DRM.
+- Since v10.7, `dietpi-network` provides a dedicated tool for network configuration. v10.9 improves Wi-Fi auto-reconnect and adds gateway subnet checks.
+- Since v10.8, [DietPi-Software](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) accepts named IDs. v10.9 adds tab completion for IDs.
+- In v10.9, [DietPi-Fan_Control](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-fan_control) adds support for configuring temperature-controlled Raspberry Pi cooling fans. GPIO and PWM options depend on the Raspberry Pi model and software.
+
+[Current DietPi documentation](https://dietpi.com/docs/dietpi_tools/)
+
 ## DietPi launcher
 
 It provides an easy access to all DietPi OS tools, and it could be accessed by running next command:

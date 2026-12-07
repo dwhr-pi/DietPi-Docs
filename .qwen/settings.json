@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rmdir *)"
+    ]
+  },
+  "$version": 4
+}

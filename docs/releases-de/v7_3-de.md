@@ -4,7 +4,7 @@
 
 ### Ü;berblick
 
-Willkommen zur **Ver&ouml;ffentlichung vom Juni 2021** :octicons-heart-16: von **DietPi**. Es enthält 6 neue Softwaretitel, die verschiedene Bereiche abdecken, wie Sicherheit, Medienverwaltung, Multiroom-Audiol&ouml;sung oder eine leichtgewichtige Kubernetes-Distribution, die speziell für IoT- und Edge-Computing entwickelt wurde.
+Willkommen zur **Veröffentlichung vom Juni 2021** :octicons-heart-16: von **DietPi**. Es enthält 6 neue Softwaretitel, die verschiedene Bereiche abdecken, wie Sicherheit, Medienverwaltung, Multiroom-Audiolösung oder eine leichtgewichtige Kubernetes-Distribution, die speziell für IoT- und Edge-Computing entwickelt wurde.
 
 ### Neue Softwaretitel {: #new-software-in-73 }
 
@@ -12,7 +12,7 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juni 2021** :octicons-heart-16: von *
 
     AdGuard Home ist eine netzwerkweite Software zum Blockieren von Werbung und Tracking, ähnlich wie [Pi-hole](../../software/dns_servers/#pi-hole), die bereits von DietPi unterstützt wird.
 
-    Es deckt alle Ihre Geräte ab, und Sie ben&ouml;tigen dafür keine clientseitige Software. Besonders mit dem Aufkommen von Internet-of-Things und vernetzten Geräten wird es immer wichtiger, Ihr gesamtes Netzwerk kontrollieren zu k&ouml;nnen.
+    Es deckt alle Ihre Geräte ab, und Sie benötigen dafür keine clientseitige Software. Besonders mit dem Aufkommen von Internet-of-Things und vernetzten Geräten wird es immer wichtiger, Ihr gesamtes Netzwerk kontrollieren zu können.
 
     ![DietPi AdGuard Home](../assets/images/dietpi-software-dnsserver-adguard.gif){: width="500" loading="lazy"}
 
@@ -22,7 +22,7 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juni 2021** :octicons-heart-16: von *
 
     ![Beets-Logo](../assets/images/dietpi-software-media-beets.png){: width="144" height="144" loading="lazy"}
 
-    **Beets** ist ein Befehlszeilen-Mediathekverwaltungssystem für Musikfreaks. Es ist als Bibliothek konzipiert und kann fast alles tun, was Sie sich für Ihre Musiksammlung vorstellen k&ouml;nnen.
+    **Beets** ist ein Befehlszeilen-Mediathekverwaltungssystem für Musikfreaks. Es ist als Bibliothek konzipiert und kann fast alles tun, was Sie sich für Ihre Musiksammlung vorstellen können.
 
     Wie auf der offiziellen Website angegeben, _ist der Zweck von **Beets**, Ihre Musiksammlung ein für alle Mal richtig zu machen_.
 
@@ -42,7 +42,7 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juni 2021** :octicons-heart-16: von *
 
     **Snapcast** zentralisiert die Ü;bertragung von Audiostreams und übernimmt das Senden von Audiostreams an drahtlose Empfänger, wodurch ein **drahtloses Multiroom-Lautsprechersystem** entsteht.
 
-    Mit Snapcast k&ouml;nnen sich viele verschiedene Clients mit demselben Server verbinden, um dasselbe Audio zu streamen. Sie k&ouml;nnen Lautsprecher gruppieren und die Latenz für jeden Lautsprecher anpassen.
+    Mit Snapcast können sich viele verschiedene Clients mit demselben Server verbinden, um dasselbe Audio zu streamen. Sie können Lautsprecher gruppieren und die Latenz für jeden Lautsprecher anpassen.
 
     Jetzt verfügbar zur Installation mit [`dietpi-software`](../../dietpi_tools/#dietpi-software) oder direkt mit den Software-IDs `191` und `192`. Vielen Dank an @foxy82 für die Implementierung dieser Softwaretitel: <https://github.com/MichaIng/DietPi/pull/4465>
 
@@ -50,9 +50,9 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juni 2021** :octicons-heart-16: von *
 
     ![K3s-Logo](../assets/images/logo-k3s.svg){: width="300" height="116" loading="lazy"}
 
-    **K3s** hat alle erforderlichen Kubernetes-Teile, einschlie&szlig;lich Abhängigkeiten, in einer einzigen Binärdatei zusammengestellt. Während es Tools und Distributionen gibt, die bei der Installation der Kubernetes-spezifischen Komponenten eines Clusters helfen, ist der Wert einer einzelnen Binärdatei für Edge-Anwendungsfälle klar: Vereinfacht sowohl die einfache Installation, den Laufzeitbetrieb als auch die Wartung von Kubernetes.
+    **K3s** hat alle erforderlichen Kubernetes-Teile, einschließlich Abhängigkeiten, in einer einzigen Binärdatei zusammengestellt. Während es Tools und Distributionen gibt, die bei der Installation der Kubernetes-spezifischen Komponenten eines Clusters helfen, ist der Wert einer einzelnen Binärdatei für Edge-Anwendungsfälle klar: Vereinfacht sowohl die einfache Installation, den Laufzeitbetrieb als auch die Wartung von Kubernetes.
 
-    **K3s** ist Kubernetes, verpackt in einen einfachen Launcher, der einen Gro&szlig;teil der Komplexität von TLS und Optionen für die eingebetteten Binärdateien handhabt. Es macht die Container-Orchestrierung im Wesentlichen einfacher zu installieren, auszuführen oder zu betreiben.
+    **K3s** ist Kubernetes, verpackt in einen einfachen Launcher, der einen Großteil der Komplexität von TLS und Optionen für die eingebetteten Binärdateien handhabt. Es macht die Container-Orchestrierung im Wesentlichen einfacher zu installieren, auszuführen oder zu betreiben.
 
     Jetzt verfügbar zur Installation mit [`dietpi-software`](../../dietpi_tools/#dietpi-software) oder direkt mit den Software-IDs `193`. Vielen Dank an @mortenlj für die Implementierung dieses Softwaretitels: <https://github.com/MichaIng/DietPi/pull/4476>
 
@@ -76,13 +76,13 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juni 2021** :octicons-heart-16: von *
 
     Der OpenSSH-Client wurde immer beim ersten Booten installiert, auch wenn er nicht angefordert wurde.
 
-- [**DietPi-Backup**](../../dietpi_tools/#dietpi-backup-backuprestore) :octicons-arrow-right-16: Das Einschlie&szlig;en/Ausschlie&szlig;en-Filter-Handling wurde überarbeitet. `/mnt` (`dietpi_userdata`) und `/media`-bezogene Regeln werden jetzt über die bearbeitbare benutzerdefinierte Filterdatei hinzugefügt, was Benutzern mehr Kontrolle über diese gibt. Insbesondere erlaubt es, andere Einhängepunkte unterhalb von `/mnt` einzufügen, also externe `dietpi_userdata`, was zuvor aufgrund der Reihenfolge, in der diese Filterregeln angewendet werden, unm&ouml;glich war.
+- [**DietPi-Backup**](../../dietpi_tools/#dietpi-backup-backuprestore) :octicons-arrow-right-16: Das Einschließen/Ausschließen-Filter-Handling wurde überarbeitet. `/mnt` (`dietpi_userdata`) und `/media`-bezogene Regeln werden jetzt über die bearbeitbare benutzerdefinierte Filterdatei hinzugefügt, was Benutzern mehr Kontrolle über diese gibt. Insbesondere erlaubt es, andere Einhängepunkte unterhalb von `/mnt` einzufügen, also externe `dietpi_userdata`, was zuvor aufgrund der Reihenfolge, in der diese Filterregeln angewendet werden, unmöglich war.
 
 - [**DietPi-JustBoom**](../../dietpi_tools/#dietpi-justboom) :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem der Equalizer immer als "Aus" angezeigt wurde, selbst wenn er es war gerade oder zuvor aktiviert (v7.2-Regression). Vielen Dank an [phpBB:shao](https://dietpi.com/phpbb/memberlist.php?username=shao){: class="nospellcheck"} für die Meldung dieses Problems: [ALSA-Equalizer funktioniert nicht](https://dietpi.com/phpbb/viewtopic.php?p=35072#p35072)
 
 - [**DietPi-VPN**](../../dietpi_tools/#dietpi-vpn) :octicons-arrow-right-16: Der Killswitch wurde angepasst, um eingehende SSH-Verbindungen zuzulassen. Vielen Dank an @yslupdates für diese Anfrage: <https://github.com/MichaIng/DietPi/issues/4447>
 
-- [**DietPi-Config**](../../dietpi_tools/#dietpi-configuration) :octicons-arrow-right-16: Unterstützung für das Allo Boss2 DAC OLED-Display wurde zu den **Anzeigeoptionen hinzugefügt ** > Menü **LCD/OLED-Panel-Addon**. Wenn Sie den Allo Boss2 DAC als Soundkarte auswählen, werden Sie gefragt, ob Sie auch das OLED-Display aktivieren m&ouml;chten.
+- [**DietPi-Config**](../../dietpi_tools/#dietpi-configuration) :octicons-arrow-right-16: Unterstützung für das Allo Boss2 DAC OLED-Display wurde zu den **Anzeigeoptionen hinzugefügt ** > Menü **LCD/OLED-Panel-Addon**. Wenn Sie den Allo Boss2 DAC als Soundkarte auswählen, werden Sie gefragt, ob Sie auch das OLED-Display aktivieren möchten.
 
 ### Verbesserungen {: #changes-73 }
 

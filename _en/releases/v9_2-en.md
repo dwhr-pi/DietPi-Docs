@@ -1,0 +1,33 @@
+# Release Notes
+
+## March 2024 (version 9.2)
+
+### Overview
+
+The **March 16th, 2024** release of **DietPi v9.2** comes with a enhanced **NanoPi R4S** image. Additionally, enhancements and bug fixes for several `dietpi-software` options are included.
+
+![Raspberry Pi 3A+ on a tree](https://dietpi.com/docs/assets/images/dietpi-release-v9_02.jpg){: width="800" height="600" loading="lazy"}
+
+!!! cite "Pi 3A+. *Photo by `StephanStS`, DietPi*"
+
+### Enhancements
+
+- [**DietPi-Tools**](https://dietpi.com/docs/dietpi_tools/) | [**DietPi-Banner**](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-banner) :octicons-arrow-right-16: Support for showing the current RAM usage was added. Many thanks to @Andr3Carvalh0 for the implementation: <https://github.com/MichaIng/DietPi/pull/6844>
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) :octicons-arrow-right-16: It is now possible to run `dietpi-software list` concurrent to other dietpi-software instances, and as non-root user. This avoids an issue in DietPi-Dashboard, where opening dietpi-software in the Terminal and switching to the Software page, caused an infinite hang.
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) | [**Gogs**](https://dietpi.com/docs/software/cloud/#gogs)/[**Gitea**](https://dietpi.com/docs/software/cloud/#gitea) :octicons-arrow-right-16: Using repositories via SSH should now work OOTB with new installs and reinstalls. If pull or push operations via SSH fail in your case, try to give the respective user a default shell: `sudo usermod -s /bin/dash gogs` respectively `sudo usermod -s /bin/dash gitea`. This is now included in our default setup. Many thanks to @din14970 for reporting this missing feature: <https://github.com/MichaIng/DietPi/discussions/6964#discussioncomment-8813390>
+
+### Bug fixes
+
+- [**NanoPi R4S**](https://dietpi.com/docs/hardware/#nanopi-series-friendlyelec) :octicons-arrow-right-16: Resolved an issue where Ethernet adapter of the "LAN" port could disappear after a soft reboot. Many thanks to @idaanx for reporting this issue: <https://github.com/MichaIng/DietPi/issues/6342>
+- **DietPi-Globals** :octicons-arrow-right-16: Resolved an issue where a concurrent DietPi script detection could have prevented the start of a script, if a previous instance was killed via `SIGKILL`.
+- [**DietPi-Tools**](https://dietpi.com/docs/dietpi_tools/) | [**DietPi-Config**](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-config) :octicons-arrow-right-16: Resolved an issue where a WiFi connection, configured for the first time via dietpi-config from a local terminal session, was automatically stopped when exiting or logging out from the terminal session.
+- [**DietPi-Tools**](https://dietpi.com/docs/dietpi_tools/) | [**DietPi-Config**](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-config) :octicons-arrow-right-16: Resolved an issue on RPi systems, where HDMI audio did not work if full KMS was enabled. The firmware/bcm2835 HDMI audio driver conflicts with the full KMS display driver, hence the VC4 HDMI driver needs to be used instead. That one however only supports the IEC958 audio format, which requires a complex ALSA config. This config is shipped with the `libasound2-data` package of the RPi APT repository, but it was overwritten by our `/etc/asound.conf`. For HDMI audio to work with KMS, the `default` or `sysdefault` ALSA PCM needs to be used by players. This is usually the case, but some allow to select a specific sound card, in which case the ALSA config and plugin for IEC958 conversion is bypassed, breaking HDMI audio. Many thanks to [@Lollly2997](https://dietpi.com/forum/u/Lollly2997){: class="nospellcheck"} for reporting this issue. We are working with Amiberry on a solution for Amiberry in particular. This fix is for the underlying system level: <https://dietpi.com/forum/t/19568>
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) | [**PaperMC**](https://dietpi.com/docs/software/gaming/#papermc) :octicons-arrow-right-16: Resolved an issue where installing the Geyser and Floodgate plugins failed due to changed download URLs, and a false syntax in the Geyser config file. Many thanks to @boterocamilo for reporting this issue: <https://github.com/MichaIng/DietPi/issues/6898>
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) | [**Nextcloud**](https://dietpi.com/docs/software/cloud/#nextcloud) :octicons-arrow-right-16: Resolved an issue with the updated Nginx config where assets were served with the wrong MIME type. This fix was backported to v9.1 and a live patch offered. Many thanks to [@howardroark](https://dietpi.com/forum/u/howardroark){: class="nospellcheck"} for reporting this issue: <https://dietpi.com/forum/t/nextcloud-theme-broken-after-upgrade-v9-1-1/19372>
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) | [**Home Assistant**](https://dietpi.com/docs/software/home_automation/#home-assistant) :octicons-arrow-right-16: Resolved an issue on x86_64 and ARMv8 systems where some core integrations did not work if no C++ compiler was installed. If you are affected by this, `apt install g++ && systemctl restart home-assistant` will fix it. Many thanks to @pdsakurai for fixing this issue in our install code: <https://github.com/MichaIng/DietPi/pull/6931>
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) | [**Icecast/DarkIce**](https://dietpi.com/docs/software/media/#icecast) :octicons-arrow-right-16: Resolved an issue where the service failed to start due to false config file permissions.
+- [**DietPi-Software**](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) |  [**LXQt**](https://dietpi.com/docs/software/desktop/#lxqt) :octicons-arrow-right-16: Resolved an issue where the installation failed on Trixie and RISC-V systems, since we did not host a config archive for those Debian versions yet. Many thanks to @jtmoon79 for reporting this issue: <https://github.com/MichaIng/DietPi/issues/6939>
+
+As always, many smaller code performance and stability improvements, visual and spelling fixes have been done, too much to list all of them here. Check out all code changes of this release on GitHub: <https://github.com/MichaIng/DietPi/pull/6955>
+
+Source: [DietPi documentation](https://github.com/MichaIng/DietPi-Docs/blob/e2ba20a1b6f6fdf60c54bda74bb55bf2fdff8e8b/docs/releases/v9_2.md), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Links were adapted for this edition.

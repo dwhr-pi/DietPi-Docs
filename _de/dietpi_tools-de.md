@@ -3,6 +3,15 @@ Beschreibung: Anleitungen zu den grundlegenden DietPi-Tools
 ---
 # DietPi-Tools
 
+## Neuerungen in DietPi
+
+- [DietPi-Display](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-display) stellt Konsolenauflösung und Drehung über KMS/DRM ein.
+- Seit v10.7 gibt es mit `dietpi-network` ein eigenes Werkzeug für die Netzwerkkonfiguration. v10.9 verbessert die automatische WLAN-Wiederverbindung und prüft das Subnetz des Gateways.
+- Seit v10.8 akzeptiert [DietPi-Software](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-software) benannte IDs. Seit v10.9 lassen sich IDs mit der Tabulatortaste vervollständigen.
+- [DietPi-Fan_Control](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-fan_control) richtet seit v10.9 temperaturgesteuerte Lüfter für den Raspberry Pi ein. Die GPIO- und PWM-Optionen hängen vom Modell und der Software ab.
+
+[Aktuelle DietPi-Dokumentation](https://dietpi.com/docs/dietpi_tools/)
+
 ## DietPi-Launcher
 
 Es bietet einen einfachen Zugriff auf alle DietPi OS-Tools und kann durch Ausführen des nächsten Befehls aufgerufen werden:
@@ -609,7 +618,7 @@ dietpi-survey
 
     Im Folgenden sehen Sie ein Beispiel, wie diese Datei aussehen könnte:
 
-   ```sh
+    ```sh
     #!/bin/bash
     ((aDIETPI_VERSION[6.34]++))
     ((aGIT_BRANCH[MichaIng/master]++))
@@ -622,7 +631,7 @@ dietpi-survey
     ((aNETWORK_INTERFACE[eth0]++))
     # -------------------------
     # DietPi-Software installs
-	# DietPi-Software installiert
+    # DietPi-Software installiert
     # -------------------------
     ((aSOFTWARE[${aSOFTWARE_NAME6_34[103]:=103}]++))
     ((aSOFTWARE[${aSOFTWARE_NAME6_34[104]:=104}]++))

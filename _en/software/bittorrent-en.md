@@ -1,5 +1,11 @@
 # BitTorrent / Download Tools
 
+## Recent DietPi changes
+
+DietPi v8.5 added [Prowlarr](https://dietpi.com/docs/software/bittorrent/#prowlarr). v9.18 added [LazyLibrarian](https://dietpi.com/docs/software/bittorrent/#lazylibrarian). Readarr was removed from the catalogue in v10.9. Updating DietPi leaves existing installations in place.
+
+[Current DietPi documentation](https://dietpi.com/docs/releases/v10_9/)
+
 ## Overview
 
 - [**Transmission - Lightweight BitTorrent server with web interface**](#transmission)

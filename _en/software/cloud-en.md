@@ -1,5 +1,16 @@
 # Cloud & Backup systems
 
+## Recent DietPi changes
+
+- [Immich](https://dietpi.com/docs/software/cloud/#immich) stores and organises photos and videos. DietPi offers it for 64-bit ARMv8 and x86_64 on Debian Trixie or newer. The optional machine learning component has separate requirements.
+- [HomeBox](https://dietpi.com/docs/software/cloud/#homebox) tracks household inventory.
+- [Paperless-ngx](https://dietpi.com/docs/software/cloud/#paperless-ngx) makes scanned documents searchable with OCR and full-text search. DietPi v10.9 offers it as `paperlessngx` for ARMv8 and x86_64 with at least 2 GiB of RAM plus swap.
+- [Yuvomi](https://dietpi.com/docs/software/cloud/#yuvomi) is a self-hosted family planner with a calendar, tasks, meals, shopping lists and a budget. Keep its database encryption key with your backups.
+- [Immich](https://dietpi.com/docs/software/cloud/#immich) backs up and organises photos and videos. DietPi supports it on Debian Trixie or newer on ARMv8 and x86_64. The separate [Immich Machine Learning](https://dietpi.com/docs/software/cloud/#immich-machine-learning) service currently requires Trixie on those architectures.
+- For a current [Nextcloud](https://dietpi.com/docs/software/cloud/#nextcloud) installation, use the PHP version installed on the system when configuring OPcache, restart PHP-FPM, and check the Nextcloud administration panel. The PHP 7.4 path and the `opcache.php` screenshot below document older installations. DietPi no longer installs that GUI with Nextcloud.
+
+[Current DietPi documentation](https://dietpi.com/docs/software/cloud/)
+
 ## Overview
 
 - [**ownCloud - Your own personal cloud based backup/data storage system**](#owncloud)

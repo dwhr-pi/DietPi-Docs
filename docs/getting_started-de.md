@@ -1,5 +1,11 @@
 # Einstieg
 
+## Neuerungen in DietPi
+
+Seit DietPi v9.13 müssen beim ersten Einrichten die Standardpasswörter für Benutzer und Softwareinstallationen geändert werden. Vergib neue Passwörter, sobald die Einrichtung dich dazu auffordert. Die folgende ursprüngliche Anmeldeanleitung beschreibt den Einstieg bei älteren Images.
+
+[Aktuelle DietPi-Dokumentation](https://dietpi.com/docs/releases/v9_13/)
+
 ## Überblick
 
 Sobald Sie die [DietPi-Installation](../install/) abgeschlossen haben, können Sie wählen, ob Sie ein oder mehrere [DietPi-optimierte Softwareelemente](../software/) installieren oder eines der [DietPi-Tools](../ dietpi_tools/).

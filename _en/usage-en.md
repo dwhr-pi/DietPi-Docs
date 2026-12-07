@@ -156,6 +156,8 @@ To achieve the basic network configuration the following options shall be taken 
 
 - Run with WiFi: `AUTO_SETUP_NET_WIFI_ENABLED`, `AUTO_SETUP_NET_WIFI_COUNTRY_CODE` in combination with `dietpi-wifi.txt`
 - Use a static IP address: `AUTO_SETUP_NET_USESTATIC`, `AUTO_SETUP_NET_STATIC_IP`, `AUTO_SETUP_NET_STATIC_MASK`, `AUTO_SETUP_NET_STATIC_GATEWAY`, `AUTO_SETUP_NET_STATIC_DNS`, `AUTO_SETUP_DHCP_TO_STATIC`
+
+In the current `dietpi.txt`, put the prefix length in the address, for example `AUTO_SETUP_NET_STATIC_IP=192.168.0.100/24`. `AUTO_SETUP_NET_STATIC_MASK`, `AUTO_SETUP_FILE_SERVER_INDEX` and `AUTO_SETUP_ACCEPT_LICENSE` are historical options retained here for older examples. Use `AUTO_SETUP_AUTOMATED=1` for current unattended setup. [Current automation instructions](https://dietpi.com/docs/usage/)
 - Usage of a proxy server: `CONFIG_PROXY_ADDRESS`, `CONFIG_PROXY_PORT`, `CONFIG_PROXY_USERNAME`, `CONFIG_PROXY_PASSWORD`
 
 #### System options

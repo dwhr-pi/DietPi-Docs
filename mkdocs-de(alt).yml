@@ -14,7 +14,7 @@ theme:
   name: material # Die verfügbaren installierten Designs sind: mkdocs, readthedocs, material
   custom_dir: overrides # https://www.mkdocs.org/user-guide/styling-your-docs/#using-the-theme-custom_dir
 
-  # JavaScript von MkDocs nicht einschliessen
+  # JavaScript von MkDocs nicht einschließen
   include_search_page: false
   search_index_only: true
 
@@ -42,7 +42,7 @@ markdown_extensions:
     emoji_index: !!python/name:materialx.emoji.twemoji
     emoji_generator: !!python/name:materialx.emoji.to_svg
 - pymdownx.keys # Tastensymbole der Tastatur
-- pymdownx.magiclink: # Verlinkt automatisch URLs und E-Mail-Adressen, die keine spitzen Klammern sind, und ermoeglicht das Kürzen und Visualisieren von Git-Repo-Links
+- pymdownx.magiclink: # Verlinkt automatisch URLs und E-Mail-Adressen, die keine spitzen Klammern sind, und ermöglicht das Kürzen und Visualisieren von Git-Repo-Links
     repo_url_shortener: true
     repo_url_shorthand: true
 - pymdownx.superfences # Eingegrenzte Codebloecke, zB innerhalb von Listen, Ermahnungen, Details oder Tabbed-Bloecken
@@ -56,7 +56,7 @@ markdown_extensions:
 #- pymdownx.arithmatex # Unterstützung mathematischer Begriffe in LaTeX
 #- pymdownx.caret # Hochstellen von <sup> und Einfügen von <ins> über Caret ^
 #- pymdownx.critic # Text kommentieren, hervorheben, hinzufügen oder durchstreichen
-#- pymdownx.highlight # Konfigurieren Sie die Codehervorhebung für alle Codedefinitionen, eingez&auml;unt, inline und durch Einrückung blockiert
+#- pymdownx.highlight # Konfigurieren Sie die Codehervorhebung für alle Codedefinitionen, eingezäunt, inline und durch Einrückung blockiert
 #- pymdownx.inlinehilite # Syntax im Inline-Code hervorheben
 #- pymdownx.mark # Text markieren <mark> via ==text==
 #- pymdownx.smartsymbols # Einfache Symbolsyntax (Warenzeichen, Copyright, Pfeile, ...)
@@ -102,13 +102,13 @@ nav:
   - DietPi-Tools: dietpi_tools-de.md
   - Anwendungshinweise / HowTo: usage-de.md
   - Unterstützte Hardware: hardware-de.md
-  - Ver&ouml;ffentlichungen: releases-de.md
+  - Veröffentlichungen: releases-de.md
   - Referenzen: references-de.md
 - OPTIMIERTE SOFTWARE:
   - Übersicht: software-de.md
   - Erweiterte Vernetzung: software-de/advanced_networking-de.md
   - BitTorrent & Download-Tools: software-de/bittorrent-de.md
-  - Kamera & &Uuml;berwachung: software-de/camera-de.md
+  - Kamera & Überwachung: software-de/camera-de.md
   - Cloud- & Backup-Systeme: software-de/cloud-de.md
   - Datenbanken & Datenspeicher: software-de/databases-de.md
   - Desktops & Dienstprogramme: software-de/desktop-de.md

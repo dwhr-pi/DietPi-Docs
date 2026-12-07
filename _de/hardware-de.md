@@ -5,6 +5,12 @@ Beschreibung: DietPi Unterstützte Hardware: Raspberry Pi 4/3/2/1/Zero, Odroid, 
 
 # Unterstützte Hardware
 
+## Neuerungen in DietPi
+
+Der Raspberry Pi 5 wird seit v9.1 unterstützt. Mit v10.9 kamen Images für Odroid C5, Orange Pi 6 und 6 Plus, Orange Pi Zero 4 und Orange Pi 4A hinzu. Die aktuelle Hardwareliste enthält die passenden Images und Hinweise zum Starten der einzelnen Modelle.
+
+[Aktuelle DietPi-Dokumentation](https://dietpi.com/docs/hardware/)
+
 ## Raspberry Pi
 
 Der Raspberry Pi wurde seit seiner Einführung im Jahr 2012 mehr als 31 Millionen Mal verkauft. Jeder Raspberry Pi kann als Zweitcomputer für E-Mails und das Surfen im Internet dienen. Der wahre Spaß beginnt, wenn Sie Ihren Pi für Projekte verwenden, die von Robotern über Retro-Arcade-Automaten bis hin zu Heimmedienservern, Sicherheitskameras und so weiter reichen können.

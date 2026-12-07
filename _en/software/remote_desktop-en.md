@@ -1,6 +1,12 @@
 # Remote Desktop Access
 
-Run a **Desktop environment** on your device and access it accessed remotely via network. It is a great option for headless SBC devices.
+## Recent DietPi changes
+
+DietPi v9.20 added [RustDesk Server](https://dietpi.com/docs/software/remote_desktop/#rustdesk-server). The self-hosted server helps clients establish a direct connection and relays it when a direct connection is unavailable. v10.2 added [RustDesk Client](https://dietpi.com/docs/software/remote_desktop/#rustdesk-client) as a DietPi software option.
+
+[Current DietPi documentation](https://dietpi.com/docs/software/remote_desktop/)
+
+Run a desktop environment on your device and access it remotely over the network. This is useful for headless single-board computers.
 
 ## Overview
 

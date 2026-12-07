@@ -516,6 +516,8 @@ Available UPnP clients: <https://www.wikipedia.org/wiki/List_of_UPnP_AV_media_se
 
 ## Ampache
 
+On current DietPi installations, Ampache reads `/mnt/dietpi_userdata/ampache/config/ampache.cfg.php`. The path under `/var/www/ampache/` below applies to older Debian Buster installations. [Current Ampache instructions](https://dietpi.com/docs/software/media/#ampache)
+
 A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
 
 Also Installs:

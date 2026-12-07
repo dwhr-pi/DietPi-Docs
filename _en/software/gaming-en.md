@@ -70,19 +70,19 @@ Cuberite allows you to create a single, blazingly fast Minecraft server, which u
     - General server settings:
 
         ```
-        /mnt/dietpi_userdata/cubrite/settings.ini
+        /mnt/dietpi_userdata/cuberite/settings.ini
         ```
 
     - Settings for the web administration:
 
         ```
-        /mnt/dietpi_userdata/cubrite/webadmin.ini
+        /mnt/dietpi_userdata/cuberite/webadmin.ini
         ```
 
     - Settings for the world:
 
         ```
-        /mnt/dietpi_userdata/cubrite/world/world.ini
+        /mnt/dietpi_userdata/cuberite/world/world.ini
         ```
 
 === "Restart service"
@@ -95,7 +95,7 @@ Cuberite allows you to create a single, blazingly fast Minecraft server, which u
 
 === "View logs"
 
-    - Log files: `/mnt/dietpi_userdata/cubrite/logs/`
+    - Log files: `/mnt/dietpi_userdata/cuberite/logs/`
     - Service logs: `journalctl -u cuberite`
 
 === "Update"
@@ -322,6 +322,16 @@ YouTube video tutorial #1: *Amiga on the Raspberry Pi with DietPi and Amiberry: 
 <iframe src="https://www.youtube-nocookie.com/embed/osBU7iVSQ78?rel=0" frameborder="0" allow="fullscreen" width="560" height="315" loading="lazy"></iframe>
 
 YouTube video tutorial #2: [Amiga on the Raspberry Pi with DietPi and Amiberry: Workbench and Autobooting](https://www.youtube.com/watch?v=LU-G0PRNffQ)
+
+## Amiberry-Lite
+
+Amiberry-Lite is a lighter Amiga emulator for Raspberry Pi 3–class devices and other lower-powered boards. On ARMv6 devices such as the original Raspberry Pi and Pi Zero, use Amiberry.
+
+- Data: `/mnt/dietpi_userdata/amiberry-lite`
+- Kickstart ROMs: `/mnt/dietpi_userdata/amiberry-lite/roms`
+- Configuration: `/mnt/dietpi_userdata/amiberry-lite/conf`
+
+Start the service with `systemctl start amiberry-lite`. For startup at boot, select Amiberry-Lite in `dietpi-autostart`. [Official Amiberry-Lite instructions](https://dietpi.com/docs/software/gaming/#amiberry-lite)
 
 ## DXX-Rebirth
 

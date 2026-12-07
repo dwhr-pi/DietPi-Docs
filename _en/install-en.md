@@ -5,6 +5,12 @@ title: How to install DietPi
 
 # How to install DietPi
 
+## Recent DietPi changes
+
+Current DietPi images are available for Debian 13 (Trixie). On a PC or virtual machine, select the image for your hypervisor, such as VirtualBox, Proxmox or VMware ESXi. For VirtualBox, decompress the downloaded archive and import the OVA. Verify the SHA-256 checksum when the download provides one. The examples below may show earlier image names.
+
+[Current DietPi documentation](https://dietpi.com/docs/install/)
+
 The installation of DietPi consists of few steps:
 
 - Provide an installation media (e.g. SD card for single board computer or USB stick for PC)

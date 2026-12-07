@@ -1,0 +1,27 @@
+# Release Notes
+
+## August 2022 (version 8.8)
+
+### Overview
+
+The **August 27th, 2022** release of **DietPi v8.8** comes with a `Dietpi-Imager` feature extension and a couple of minor bug fixes.
+
+![mushroom in tree](https://dietpi.com/docs/assets/images/dietpi-release-v8_8.jpg){: width="480" height="317" loading="lazy"}
+
+!!! cite "*Photo by KristinaStrapcova, Pixabay*"
+
+### Improvements
+
+- **DietPi-Imager** :octicons-arrow-right-16: It is now possible to skip the 7z archive creation but have the raw image file created only. Many thanks to @DrCWO for requesting this feature: <https://github.com/MichaIng/DietPi/issues/5687>
+- **DietPi-Imager** :octicons-arrow-right-16: It is now possible to shrink the originating image's/drive's filesystems and partitions only, instead of creating a new image file from it by passing/exporting the variable `SHRINK_ONLY=1`.
+- **DietPi-Imager** :octicons-arrow-right-16: The `dietpi-fs_partition_resize.service` is now enabled automatically on the source image/drive before it is shrunk. This way it is assured that the shrunk original system as well as the newly created image will have their root partition and filesystem expanded automatically on next boot. Many thanks to @DrCWO for suggesting this enhancement: <https://github.com/MichaIng/DietPi/issues/5672>
+
+### Bug Fixes
+
+- **DietPi-Installer** :octicons-arrow-right-16: The common Debian images on Linode VPS (cloud computing server) can now be converted into DietPi. This was previously failing since these images intentionally do not contain a partition table, so that GRUB cannot be flashed. Many thanks to @mews-se for reporting this issue: <https://github.com/MichaIng/DietPi/issues/5691>
+- **DietPi-Software** | [**vaultwarden**](https://dietpi.com/docs/software/cloud/#vaultwarden) :octicons-arrow-right-16: Resolved an issue where the installation failed on Buster systems. Many thanks to @anubis-genix for reporting this issue: <https://github.com/MichaIng/DietPi/issues/5681>
+- **DietPi-Software** | [**vaultwarden**](https://dietpi.com/docs/software/cloud/#vaultwarden) :octicons-arrow-right-16: Resolved an issue where reinstalls onto existing pre-v1.25 vaultwarden installs lead to missing remote web vault access. Many thanks to [@jetspeed](https://dietpi.com/forum/u/jetspeed){: class="nospellcheck"} for reporting this issue: <https://dietpi.com/forum/t/vaultwarden-update-command-fail-then-vaultwarden-not-start-even-after-reboot/13350/68>
+
+As always, many smaller code performance and stability improvements, visual and spelling fixes have been done, too much to list all of them here. Check out all code changes of this release on GitHub: <https://github.com/MichaIng/DietPi/pull/5715>
+
+Source: [DietPi documentation](https://github.com/MichaIng/DietPi-Docs/blob/e2ba20a1b6f6fdf60c54bda74bb55bf2fdff8e8b/docs/releases/v8_8.md), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Links were adapted for this edition.

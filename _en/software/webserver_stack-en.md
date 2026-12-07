@@ -547,6 +547,8 @@ Official documentation: <https://www.lighttpd.net>
 
 ### Tomcat
 
+For current Debian versions, DietPi documents `tomcat10` on Bookworm, `tomcat10` or `tomcat11` on Trixie, and `tomcat11` on Forky. [Current Tomcat instructions](https://dietpi.com/docs/software/webserver_stack/#tomcat)
+
 What is **Apache Tomcat**? Essentially it’s an open-source Java servlet and Java Server Page container that lets developers implement an array of enterprise Java applications. Tomcat also runs a HTTP web server environment in which Java code can run.
 
 ![Tomcat logo](../assets/images/dietpi-software-webstack-tomcat.svg){: width="200" height="133" loading="lazy"}

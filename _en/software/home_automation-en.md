@@ -1,5 +1,11 @@
 # Home Automation
 
+## Recent DietPi changes
+
+DietPi v10.7 added [Scrypted](https://dietpi.com/docs/software/home_automation/#scrypted), a platform for integrating cameras with home automation systems. Installation requirements and the web interface setup are described in the Scrypted documentation.
+
+[Current DietPi documentation](https://dietpi.com/docs/software/home_automation/#scrypted)
+
 ## Overview
 
 - [**Home Assistant - Open-source home automation platform running on Python 3**](#home-assistant)

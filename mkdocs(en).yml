@@ -1,14 +1,14 @@
 site_name: DietPi.com Docs
-site_url: https://dietpi.com/docs/
+site_url: https://dietpi.de/docs/en/
 site_description: Official documentation pages for DietPi OS
 site_author: DietPi.com Team
 copyright: Copyright © 2021 DietPi.com | Documentation Distributed under <a target="_blank"
            href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 
 repo_name: DietPi-Docs
-repo_url: https://github.com/MichaIng/DietPi-Docs
-edit_uri: edit/dev/docs/
-docs_dir: docs
+repo_url: https://github.com/DWHR-Pi/DietPi-Docs
+edit_uri: edit/master/_en/
+docs_dir: _en
 
 theme:
   name: material # The available installed themes are: mkdocs, readthedocs, material
@@ -82,6 +82,14 @@ plugins:
     #- assets/javascripts/custom.js
 
 extra:
+  alternate:
+    - name: English
+      link: /docs/en/index-en/
+      lang: en
+    - name: Deutsch
+      link: /docs/index-de/
+      lang: de
+  homepage: /docs/en/index-en/
   social:
   - icon: fontawesome/brands/github
     link: https://github.com/MichaIng/DietPi
@@ -95,67 +103,122 @@ extra_css:
 
 nav:
 - HOME:
-  - Overview: index.md
-  - Installation: install.md
-  - Getting started: getting_started.md
-  - Software options: software.md
-  - DietPi tools: dietpi_tools.md
-  - Usage hints / HowTo: usage.md
-  - Supported hardware: hardware.md
-  - Releases: releases.md
-  - References: references.md
+  - Overview: index-en.md
+  - Installation: install-en.md
+  - Getting started: getting_started-en.md
+  - Software options: software-en.md
+  - DietPi tools: dietpi_tools-en.md
+  - Usage hints / HowTo: usage-en.md
+  - Supported hardware: hardware-en.md
+  - Releases: releases-en.md
+  - References: references-en.md
 - OPTIMISED SOFTWARE:
-  - Overview: software.md
-  - Advanced Networking: software/advanced_networking.md
-  - BitTorrent & Download Tools: software/bittorrent.md
-  - Camera & Surveillance: software/camera.md
-  - Cloud & Backup Systems: software/cloud.md
-  - Databases & Data Stores: software/databases.md
-  - Desktops & Utilities: software/desktop.md
-  - Development & Programming: software/programming.md
-  - Distributed Projects: software/distributed_projects.md
-  - DNS Servers: software/dns_servers.md
-  - File Servers: software/file_servers.md
-  - Gaming & Emulation: software/gaming.md
-  - Hardware Projects: software/hardware_projects.md
-  - Home Automation: software/home_automation.md
-  - Logging Systems: software/log_system.md
-  - Media Systems: software/media.md
-  - Printing Servers: software/printing.md
-  - Remote Desktop & Remote Access: software/remote_desktop.md
-  - Social & Search: software/social.md
-  - SSH Servers: software/ssh.md
-  - System Security: software/system_security.md
-  - System Stats & Management: software/system_stats.md
-  - VPN: software/vpn.md
-  - Web Development: software/webserver_stack.md
+  - Overview: software-en.md
+  - Advanced Networking: software/advanced_networking-en.md
+  - BitTorrent & Download Tools: software/bittorrent-en.md
+  - Camera & Surveillance: software/camera-en.md
+  - Cloud & Backup Systems: software/cloud-en.md
+  - Databases & Data Stores: software/databases-en.md
+  - Desktops & Utilities: software/desktop-en.md
+  - Development & Programming: software/programming-en.md
+  - Distributed Projects: software/distributed_projects-en.md
+  - DNS Servers: software/dns_servers-en.md
+  - File Servers: software/file_servers-en.md
+  - Gaming & Emulation: software/gaming-en.md
+  - Hardware Projects: software/hardware_projects-en.md
+  - Home Automation: software/home_automation-en.md
+  - Logging Systems: software/log_system-en.md
+  - Media Systems: software/media-en.md
+  - Printing Servers: software/printing-en.md
+  - Remote Desktop & Remote Access: software/remote_desktop-en.md
+  - Social & Search: software/social-en.md
+  - SSH Servers: software/ssh-en.md
+  - System Security: software/system_security-en.md
+  - System Stats & Management: software/system_stats-en.md
+  - VPN: software/vpn-en.md
+  - Web Development: software/webserver_stack-en.md
 - RELEASES:
-  - Overview: releases.md
-  - v8.1 February 2022: releases/v8_1.md
-  - v8.0 January 2022: releases/v8_0.md
-  - v7.9 December 2021: releases/v7_9.md
-  - v7.8 November 2021: releases/v7_8.md
-  - v7.7 October 2021: releases/v7_7.md
-  - v7.6 September 2021: releases/v7_6.md
-  - v7.5 August 2021: releases/v7_5.md
-  - v7.4 July 2021: releases/v7_4.md
-  - v7.3 June 2021: releases/v7_3.md
-  - v7.2 May 2021: releases/v7_2.md
-  - v7.1 April 2021: releases/v7_1.md
-  - v7.0 February 2021: releases/v7_0.md
-  - v6.34 December 2020: releases/v6_34.md
-  - v6.33 October 2020: releases/v6_33.md
-  - v6.32 August 2020: releases/v6_32.md
-  - v6.31 July 2020: releases/v6_31.md
-  - v6.30 May 2020: releases/v6_30.md
-  - v6.29 May 2020: releases/v6_29.md
-  - v6.28 January 2020: releases/v6_28.md
-  - v6.27 January 2020: releases/v6_27.md
+  - Overview: releases-en.md
+  - v10.9 November 2026: releases/v10_9-en.md
+  - v10.8 October 2026: releases/v10_8-en.md
+  - v10.7 September 2026: releases/v10_7-en.md
+  - v10.6 August 2026: releases/v10_6-en.md
+  - v10.5 June 2026: releases/v10_5-en.md
+  - v10.4 May 2026: releases/v10_4-en.md
+  - v10.3 April 2026: releases/v10_3-en.md
+  - v10.2 March 2026: releases/v10_2-en.md
+  - v10.1 February 2026: releases/v10_1-en.md
+  - v10.0 January 2026: releases/v10_0-en.md
+  - v9.20 December 2025: releases/v9_20-en.md
+  - v9.19 November 2025: releases/v9_19-en.md
+  - v9.18 October 2025: releases/v9_18-en.md
+  - v9.17 September 2025: releases/v9_17-en.md
+  - v9.16 August 2025: releases/v9_16-en.md
+  - v9.15 July 2025: releases/v9_15-en.md
+  - v9.14 June 2025: releases/v9_14-en.md
+  - v9.13 May 2025: releases/v9_13-en.md
+  - v9.12 April 2025: releases/v9_12-en.md
+  - v9.11 February 2025, vol 2: releases/v9_11-en.md
+  - v9.10 February 2025: releases/v9_10-en.md
+  - v9.9 December 2024: releases/v9_9-en.md
+  - v9.8 October 2024: releases/v9_8-en.md
+  - v9.7 August 2024: releases/v9_7-en.md
+  - v9.6 July 2024: releases/v9_6-en.md
+  - v9.5 June 2024: releases/v9_5-en.md
+  - v9.4 May 2024: releases/v9_4-en.md
+  - v9.3 April 2024: releases/v9_3-en.md
+  - v9.2 March 2024: releases/v9_2-en.md
+  - v9.1 February 2024: releases/v9_1-en.md
+  - v9.0 January 2024: releases/v9_0-en.md
+  - v8.25 December 2023: releases/v8_25-en.md
+  - v8.24 November 2023: releases/v8_24-en.md
+  - v8.23 October 2023: releases/v8_23-en.md
+  - v8.22 September 2023: releases/v8_22-en.md
+  - v8.21 August 2023: releases/v8_21-en.md
+  - v8.20 July 2023, vol 2: releases/v8_20-en.md
+  - v8.19 July 2023: releases/v8_19-en.md
+  - v8.18 June 2023: releases/v8_18-en.md
+  - v8.17 May 2023: releases/v8_17-en.md
+  - v8.16 April 2023: releases/v8_16-en.md
+  - v8.15 March 2023: releases/v8_15-en.md
+  - v8.14 February 2023: releases/v8_14-en.md
+  - v8.13 January 2023: releases/v8_13-en.md
+  - v8.12 December 2022: releases/v8_12-en.md
+  - v8.11 November 2022: releases/v8_11-en.md
+  - v8.10 October 2022: releases/v8_10-en.md
+  - v8.9 September 2022: releases/v8_9-en.md
+  - v8.8 August 2022: releases/v8_8-en.md
+  - v8.7 July 2022, vol 2: releases/v8_7-en.md
+  - v8.6 July 2022: releases/v8_6-en.md
+  - v8.5 May 2022: releases/v8_5-en.md
+  - v8.4 April 2022, vol 2: releases/v8_4-en.md
+  - v8.3 April 2022: releases/v8_3-en.md
+  - v8.2 March 2022: releases/v8_2-en.md
+  - v8.1 February 2022: releases/v8_1-en.md
+  - v8.0 January 2022: releases/v8_0-en.md
+  - v7.9 December 2021: releases/v7_9-en.md
+  - v7.8 November 2021: releases/v7_8-en.md
+  - v7.7 October 2021: releases/v7_7-en.md
+  - v7.6 September 2021: releases/v7_6-en.md
+  - v7.5 August 2021: releases/v7_5-en.md
+  - v7.4 July 2021: releases/v7_4-en.md
+  - v7.3 June 2021: releases/v7_3-en.md
+  - v7.2 May 2021: releases/v7_2-en.md
+  - v7.1 April 2021: releases/v7_1-en.md
+  - v7.0 February 2021: releases/v7_0-en.md
+  - v6.34 December 2020: releases/v6_34-en.md
+  - v6.33 October 2020: releases/v6_33-en.md
+  - v6.32 August 2020: releases/v6_32-en.md
+  - v6.31 July 2020: releases/v6_31-en.md
+  - v6.30 May 2020: releases/v6_30-en.md
+  - v6.29 May 2020: releases/v6_29-en.md
+  - v6.28 January 2020: releases/v6_28-en.md
+  - v6.27 January 2020: releases/v6_27-en.md
   - Earlier: https://dietpi.com/phpbb/viewforum.php?f=10
 - COMMUNITY:
   # The first file "socialmedia.md" is added, otherwise in some browsers klicking on "Community" jumps directly to the first entry
   # That was the case that a klick directly jumped to the github page. (Then you leave our genious dietpi.com/docs site...) :-)
-  - Social media: socialmedia.md
+  - Social media: socialmedia-en.md
   - DietPi GitHub page: https://github.com/MichaIng/DietPi
   - DietPi Blog page: https://dietpi.com/blog/
   - Report issues: https://github.com/MichaIng/DietPi/issues

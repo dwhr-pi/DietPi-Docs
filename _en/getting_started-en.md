@@ -1,5 +1,11 @@
 # Getting started
 
+## Recent DietPi changes
+
+Since DietPi v9.13, the first-run setup requires changing default passwords for users and software installations. Choose new passwords when prompted. The original login procedure below describes how to reach the setup on older images.
+
+[Current DietPi documentation](https://dietpi.com/docs/releases/v9_13/)
+
 ## Overview
 
 Once you have done the [DietPi Installation](../install/) you can choose to install one or more [DietPi optimized software items](../software/) or run one of the [DietPi tools](../dietpi_tools/).

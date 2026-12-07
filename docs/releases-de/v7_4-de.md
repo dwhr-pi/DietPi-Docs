@@ -2,15 +2,15 @@
 
 ## Juli 2021 (Version 7.4)
 
-Willkommen zur **Ver&ouml;ffentlichung vom Juli 2021** :octicons-heart-16: von **DietPi**.
+Willkommen zur **Veröffentlichung vom Juli 2021** :octicons-heart-16: von **DietPi**.
 
 ### Neue Softwaretitel {: #new-software-74 }
 
 - [**Synapse**](../../software/social/#synapse)
 
-    Synapse ist eine Referenz-Homeserver-Implementierung, die vom Kernteam von Matrix.org in Python/Twisted geschrieben wurde. Es erm&ouml;glicht die dezentrale Kommunikation, das Speichern aller pers&ouml;nlichen Benutzerinformationen, den Chatverlauf, das Erstellen des Raums für den eigenen Gebrauch und viele andere Optionen.
+    Synapse ist eine Referenz-Homeserver-Implementierung, die vom Kernteam von Matrix.org in Python/Twisted geschrieben wurde. Es ermöglicht die dezentrale Kommunikation, das Speichern aller persönlichen Benutzerinformationen, den Chatverlauf, das Erstellen des Raums für den eigenen Gebrauch und viele andere Optionen.
 
-    Matrix Synapse ist eine gro&szlig;artige Alternative für Anwendungen wie Slack, Discord, Rocket.chat und andere.
+    Matrix Synapse ist eine großartige Alternative für Anwendungen wie Slack, Discord, Rocket.chat und andere.
 
     Jetzt verfügbar zur Installation mit [`dietpi-software`](../../dietpi_tools/#dietpi-software) oder direkt mit der Software-ID `125`.
 
@@ -26,15 +26,15 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juli 2021** :octicons-heart-16: von *
 
 ### DietPi Tools (neue / bemerkenswerte Updates) {: #dietpi-tools-74 }
 
-- [DietPi-Update](../../dietpi_tools/#dietpi-update) :octicons-arrow-right-16: Ein neues Live-Patching-System wurde implementiert. Dies erm&ouml;glicht es uns, kleine Fixes und Updates auszuliefern, die sicher mit einem einzeiligen Befehl angewendet werden k&ouml;nnen, bis die nächste DietPi-Version ver&ouml;ffentlicht wird. Live-Patches werden zusammen mit DietPi-Updates gesucht und eine Benachrichtigung wird auch im Login-Banner angezeigt, wenn neue Live-Patches gefunden wurden. Wenn verfügbar, kann jeder Patch einzeln angewendet oder verworfen werden und das Login-Banner wird Sie nicht mehr über Patches belästigen, die Sie bereits im dietpi-Update-Menü gesehen haben, unabhängig davon, ob Sie sie angewendet haben oder nicht.
-- [DietPi-Globals | `G_AGUP`](../../dietpi_tools/#useful-dietpi-shell-functions) :octicons-arrow-right-16: Unser `apt-get update`-Wrapper wirft jetzt einen Fehler, wenn einige Indexdateien dies k&ouml;nnten nicht heruntergeladen werden, z. B. aufgrund eines DNS-Fehlers. Derzeit gibt `apt-get update` eine Warnung aus, gibt aber keinen Fehlercode zurück. Es ist besser, hier eine Fehlerbehandlungsaufforderung zu haben, wo wir eine zugeh&ouml;rige Befehlsausgabe haben, als später, wenn Paketinstallationen oder Upgrades aufgrund veralteter Informationen oder fehlender Listendateien fehlschlagen.
-- **DietPi-Set_swapfile** :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem das erneute Mounten des `/tmp` tmpfs-Dateisystems fehlschlug, wenn ein anderer Dateisystemtyp unter `/tmp` gemountet wurde. Dies k&ouml;nnte insbesondere während der DietPi-PREP-Image-Erstellung der Fall sein. Vielen Dank an @timocapa für die Meldung dieses Problems: <https://github.com/MichaIng/DietPi/issues/4573#issuecomment-884993352>
+- [DietPi-Update](../../dietpi_tools/#dietpi-update) :octicons-arrow-right-16: Ein neues Live-Patching-System wurde implementiert. Dies ermöglicht es uns, kleine Fixes und Updates auszuliefern, die sicher mit einem einzeiligen Befehl angewendet werden können, bis die nächste DietPi-Version veröffentlicht wird. Live-Patches werden zusammen mit DietPi-Updates gesucht und eine Benachrichtigung wird auch im Login-Banner angezeigt, wenn neue Live-Patches gefunden wurden. Wenn verfügbar, kann jeder Patch einzeln angewendet oder verworfen werden und das Login-Banner wird Sie nicht mehr über Patches belästigen, die Sie bereits im dietpi-Update-Menü gesehen haben, unabhängig davon, ob Sie sie angewendet haben oder nicht.
+- [DietPi-Globals | `G_AGUP`](../../dietpi_tools/#useful-dietpi-shell-functions) :octicons-arrow-right-16: Unser `apt-get update`-Wrapper wirft jetzt einen Fehler, wenn einige Indexdateien dies könnten nicht heruntergeladen werden, z. B. aufgrund eines DNS-Fehlers. Derzeit gibt `apt-get update` eine Warnung aus, gibt aber keinen Fehlercode zurück. Es ist besser, hier eine Fehlerbehandlungsaufforderung zu haben, wo wir eine zugehörige Befehlsausgabe haben, als später, wenn Paketinstallationen oder Upgrades aufgrund veralteter Informationen oder fehlender Listendateien fehlschlagen.
+- **DietPi-Set_swapfile** :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem das erneute Mounten des `/tmp` tmpfs-Dateisystems fehlschlug, wenn ein anderer Dateisystemtyp unter `/tmp` gemountet wurde. Dies könnte insbesondere während der DietPi-PREP-Image-Erstellung der Fall sein. Vielen Dank an @timocapa für die Meldung dieses Problems: <https://github.com/MichaIng/DietPi/issues/4573#issuecomment-884993352>
 
 ### Debian-Betriebssystem- und Armbian-Betriebssystem-Updates {: #change-74-bullseye }
 
-- **Armbian-basierte Stretch-Systeme** :octicons-arrow-right-16: [Armbian](https://www.armbian.com/) hat die Unterstützung für Debian 9 (Stretch) aus ihrem APT-Repository eingestellt. Infolgedessen werden die APT-Quellen von Armbian-basierten Stretch-Systemen angepasst, um Kernel-, Gerätebaum-, Bootloader- und Firmware-Pakete aus der Armbian Buster-Suite zu ziehen. Diese sind mit allen Debian-Versionen kompatibel und haben keine Abhängigkeiten, die Konflikte verursachen k&ouml;nnten.
+- **Armbian-basierte Stretch-Systeme** :octicons-arrow-right-16: [Armbian](https://www.armbian.com/) hat die Unterstützung für Debian 9 (Stretch) aus ihrem APT-Repository eingestellt. Infolgedessen werden die APT-Quellen von Armbian-basierten Stretch-Systemen angepasst, um Kernel-, Gerätebaum-, Bootloader- und Firmware-Pakete aus der Armbian Buster-Suite zu ziehen. Diese sind mit allen Debian-Versionen kompatibel und haben keine Abhängigkeiten, die Konflikte verursachen könnten.
 
-- Kommende **Debian 11 (Bullseye)**-Ver&ouml;ffentlichung :octicons-arrow-right-16: Die DietPi-Installation und DietPi-Tools wurden gründlich getestet, um mit der kommenden Ver&ouml;ffentlichung – Debian 11 Bullseye – vollständig kompatibel zu sein. Lesen Sie mehr über diese Ver&ouml;ffentlichung [hier](https://www.debian.org/releases/bullseye/releasenotes).
+- Kommende **Debian 11 (Bullseye)**-Veröffentlichung :octicons-arrow-right-16: Die DietPi-Installation und DietPi-Tools wurden gründlich getestet, um mit der kommenden Veröffentlichung – Debian 11 Bullseye – vollständig kompatibel zu sein. Lesen Sie mehr über diese Veröffentlichung [hier](https://www.debian.org/releases/bullseye/releasenotes).
 
 ### Verbesserungen {: #changes-74 }
 
@@ -47,6 +47,6 @@ Willkommen zur **Ver&ouml;ffentlichung vom Juli 2021** :octicons-heart-16: von *
 - [DietPi-Software](../../software/) | **X.Org X Server** :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem der X-Server auf PINE A64 fehlschlug, da die falschen `DDX`-Treiberpakete installiert waren. Vielen Dank an @exadeci für die Meldung dieses Problems: <https://github.com/MichaIng/DietPi/issues/4541>
 - [DietPi-Software | **PaperMC**](../../software/gaming/#papermc) :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem die Installation von Geyser- und Floodgate-Plugins fehlschlug, da sich der Download-Link geändert hatte.
 - [DietPi-Software | **Home Assistant**](../../software/home_automation/#home-assistant) :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem die Installation auf ARMv6/7 fehlschlug, wenn g++ nicht installiert war.
-- [DietPi-Software | **Pi-hole**](../../software/dns_servers/#pi-hole) :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem der lokale/LAN-Zugriff über IPv6 blockiert wurde, wenn die Option dazu verfügbar war &Ouml;ffentlichen Zugriff auf das Admin-Panel blockieren wurde ausgewählt. Dies funktioniert nicht, wenn globale Unicast-IPv6-Adressen (GUA) innerhalb des LAN verwendet werden, daher müssen eindeutige lokale Adressen (ULA) aktiviert und verwendet werden, um auf das Pi-hole-Admin-Panel zuzugreifen. Vielen Dank an @dunxd für die Meldung dieses Problems: <https://github.com/MichaIng/DietPi/issues/4575>
+- [DietPi-Software | **Pi-hole**](../../software/dns_servers/#pi-hole) :octicons-arrow-right-16: Es wurde ein Problem behoben, bei dem der lokale/LAN-Zugriff über IPv6 blockiert wurde, wenn die Option dazu verfügbar war Öffentlichen Zugriff auf das Admin-Panel blockieren wurde ausgewählt. Dies funktioniert nicht, wenn globale Unicast-IPv6-Adressen (GUA) innerhalb des LAN verwendet werden, daher müssen eindeutige lokale Adressen (ULA) aktiviert und verwendet werden, um auf das Pi-hole-Admin-Panel zuzugreifen. Vielen Dank an @dunxd für die Meldung dieses Problems: <https://github.com/MichaIng/DietPi/issues/4575>
 
 Wie immer wurden viele kleinere Codeleistungs- und Stabilitätsverbesserungen sowie visuelle und Rechtschreibkorrekturen vorgenommen, zu viel, um sie alle hier aufzulisten. Sehen Sie sich alle Codeänderungen dieser Version auf GitHub an: <https://github.com/MichaIng/DietPi/pull/4584>

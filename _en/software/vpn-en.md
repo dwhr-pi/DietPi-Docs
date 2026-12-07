@@ -1,5 +1,11 @@
 # VPN
 
+## Recent DietPi changes
+
+[Tailscale](https://dietpi.com/docs/software/vpn/#tailscale) was added in v8.6. For [WireGuard](https://dietpi.com/docs/software/vpn/#wireguard), v10.8 adds `dietpi-wireguard` to configure servers and clients. The menu can manage profiles and export client configuration.
+
+[Current DietPi documentation](https://dietpi.com/docs/dietpi_tools/software_installation/#dietpi-wireguard)
+
 ## Overview
 
 - [**OpenVPN - Easy to use, minimal hassle VPN server**](#openvpn)
