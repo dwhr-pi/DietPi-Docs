@@ -20,6 +20,10 @@ Es verwendet erweitertes Markdown, wie von [MkDocs](https://www.mkdocs.org/) imp
 
 [![CodeFactor](https://www.codefactor.io/repository/github/michaing/dietpi-docs/badge)](https://www.codefactor.io/repository/github/michaing/dietpi-docs)
 
+## Snapshot
+
+![Lokale DietPi-Dokumentation mit Themenreitern und der Seite „Verweise“](.github/images/dietpi-docs-preview.png)
+
 ## Erstellen der Dokumentation
 
 - Klonen Sie es: `git clone https://github.com/dwhr-pi/DietPi-Docs.git`

@@ -20,6 +20,10 @@ It uses extended Markdown, as implemented by [MkDocs](https://www.mkdocs.org/).
 
 [![CodeFactor](https://www.codefactor.io/repository/github/michaing/dietpi-docs/badge)](https://www.codefactor.io/repository/github/michaing/dietpi-docs)
 
+## Snapshot
+
+![Local DietPi documentation showing the German References page and topic navigation](.github/images/dietpi-docs-preview.png)
+
 ## Building the documentation
 
 - Clone it: `git clone https://github.com/dwhr-pi/DietPi-Docs.git`
