@@ -31,7 +31,7 @@ It uses extended Markdown, as implemented by [MkDocs](https://www.mkdocs.org/).
 - change folder: `cd DietPi-Docs`
 - From this root directory, run: `mkdocs serve`
 
-It builds the static HTML pages into a temporary directory and starts a local web server at `http://localhost:8000`. If you have troubles accessing the MkDocs website, you could also listen on a specific IP address or all IP addresses, e.g. `mkdocs serve -a 0.0.0.0:8000`.
+It builds the static HTML pages into a temporary directory and starts a local web server at `http://127.0.0.1:18436`. If you have troubles accessing the MkDocs website, you could also specify the loopback address explicitly, e.g. `mkdocs serve -a 127.0.0.1:18436`.
 
 ## Contributing
 

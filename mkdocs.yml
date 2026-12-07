@@ -1,3 +1,4 @@
+dev_addr: 127.0.0.1:18436
 site_name: DietPi.com-Dokumentation
 site_url:  https://dietpi.de/docs/
 site_description: Offizielle Dokumentationsseiten für DietPi OS
@@ -19,6 +20,19 @@ theme:
   search_index_only: true
 
   language: de
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Dunkles Design
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Helles Design
   features:
   - navigation.tabs
   #logo: assets/images/logo.png
@@ -102,8 +116,9 @@ extra_css:
 - assets/stylesheets/custom.css
 
 nav:
-- Heim:
-  - Übersicht: index-de.md
+- Start:
+  - Start: index-de.md
+  - Mitwirken: contribute.md
   - Installation: install-de.md
   - Erste Schritte: getting_started-de.md
   - Softwareoptionen: software-de.md

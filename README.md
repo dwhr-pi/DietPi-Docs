@@ -34,10 +34,11 @@ Hiermit können Sie sich selbst eine Dokumentation als Webseite erstellen, die S
 
 - Update bzw. Upgrade von Phyton durchführen `sudo /usr/bin/python3 -m pip install --upgrade pip`
 
-Es baut die statischen HTML-Seiten in ein temporäres Verzeichnis und startet einen lokalen Webserver unter `http://localhost:8000`. Wenn Sie Probleme beim Zugriff auf die MkDocs-Website haben, können Sie auch eine bestimmte IP-Adresse oder alle IP-Adressen abhören, z. B. `mkdocs serve -a 0.0.0.0:8000`.\
-`mkdocs serve -a 192.168.178.21:8000`  
+Es baut die statischen HTML-Seiten in ein temporäres Verzeichnis und startet einen lokalen Webserver unter `http://127.0.0.1:18436`. Wenn Sie Probleme beim Zugriff auf die MkDocs-Website haben, können Sie auch die Loopback-Adresse explizit angeben, z. B. `mkdocs serve -a 127.0.0.1:18436`.\
 
 ## Mitwirken
+
+[Mitwirken in dieser Dokumentationsausgabe](docs/contribute.md) · [Contribute in English](_en/contribute.md)
 
 Es gibt viele Möglichkeiten, wie Sie zum DietPi-Projekt beitragen können. Sie könnten am DietPi-Projekt arbeiten, die Dokumentation erweitern oder einfach verschiedene Tests durchführen.
 
@@ -69,3 +70,12 @@ Die vollständige Liste der Möglichkeiten finden Sie auf unserer Seite [Beitrag
 <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png"></a>
 
 Diese Website zeigt Logos von Software und Anbietern von Drittanbietern, die von der oben genannten Lizenz ausgeschlossen sind. Sie dürfen nur im Zusammenhang mit ihrem Produkt verwendet werden. Einzelheiten finden Sie in den einzelnen Markenregeln und Lizenzen.
+
+
+## Weitere Linux-Wissensquellen
+
+- [Debian-Referenz](https://github.com/dwhr-pi/Debian-Referenz) – Handbuch zu Debian, Paketverwaltung und Systemadministration.
+- [Raspberry-Pi-Dokumentation](https://github.com/dwhr-pi/Raspberry-Pi-Documentation) – Anleitungen zu Raspberry Pi OS, Hardware und Netzwerk.
+
+
+Die Anbieter-Symbole in der Mitmachseite stammen aus [Font Awesome Free](https://fontawesome.com/license/free) (Icons CC BY 4.0). Die Marken gehören Patreon bzw. PayPal.

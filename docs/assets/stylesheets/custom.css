@@ -87,3 +87,23 @@
 .md-footer-meta a:is(:focus,:hover) {
     color: #9ccc00 !important;
 }
+
+[data-md-color-scheme="slate"] {
+    --md-primary-fg-color: #b7d94b;
+    --md-accent-fg-color: #caed62;
+    --md-typeset-a-color: #b7d94b;
+}
+
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs,
+[data-md-color-scheme="slate"] .md-footer,
+[data-md-color-scheme="slate"] .md-footer__inner {
+    background-color: #283616;
+    color: #f0f5e5;
+}
+
+[data-md-color-scheme="slate"] .md-header a:is(:focus,:hover),
+[data-md-color-scheme="slate"] .md-tabs a:is(:focus,:hover),
+[data-md-color-scheme="slate"] .md-footer__inner a:is(:focus,:hover) {
+    color: #caed62;
+}
