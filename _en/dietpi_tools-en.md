@@ -3,6 +3,16 @@ description: Guides about the basic DietPi tools
 ---
 # DietPi Tools
 
+## Find installed DietPi software and its documentation
+
+The output of `dietpi-software list` reflects the catalogue on your installed DietPi release. Entries marked `=2` are installed. Where a catalogue entry provides a documentation URL, it appears in the same output.
+
+```sh
+dietpi-software list | grep ' =2'
+```
+
+This query replaces an older static inventory from the project notes. Use the software ID from the current catalogue for new installations. [Official DietPi-Software guide](https://dietpi.com/docs/dietpi_tools/software_installation/) · [Current software catalogue](https://dietpi.com/docs/software/)
+
 ## Recent DietPi changes
 
 - [DietPi-Display](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-display) configures console modes and rotation through KMS/DRM.

@@ -13,6 +13,12 @@ Der Raspberry Pi 5 wird seit v9.1 unterstützt. Mit v10.9 kamen Images für Odro
 
 ## Raspberry Pi
 
+### Community-Projekte und Display-Fehler
+
+- **Offizielles Raspberry-Pi-Touchdisplay:** Ein älterer Bericht beschreibt einen schwarzen Bildschirm nach dem Start, während SSH weiter funktionierte. Die damals diskutierte FKMS-Einstellung gehörte zu einer früheren Grafik-Umgebung. Vergleichen Sie bei aktuellen Systemen zunächst Modell, Anschluss und Grafiktreiber mit der aktuellen DietPi-Konfiguration. [Fehlerbericht im DietPi-Forum](https://dietpi.com/forum/t/boots-to-black-screen-with-official-touchscreen-display/6502)
+- **1,3-Zoll-OLED am Raspberry Pi 4B:** Der Forenbeitrag beschreibt ein I²C-Statusdisplay. DietPi aktiviert I²C über `dietpi-config`. Wählen Sie anschließend den Treiber passend zum tatsächlichen Display-Controller. [Community-Projekt im DietPi-Forum](https://dietpi.com/forum/t/raspberry-4b-dietpi-1-3-oled-display/5576)
+- **RaspiBlitz:** Die aktuelle Projektdokumentation beschreibt die unterstützte Einrichtung eines Bitcoin- und Lightning-Knotens. Die ältere DietPi-Variante ist ein Community-Ansatz. [Aktuelle RaspiBlitz-Dokumentation](https://docs.raspiblitz.org/) · [Alternative Plattformen auf GitHub](https://github.com/raspiblitz/raspiblitz/blob/dev/alternative.platforms/README.md) · [Historisches openoms-Repository](https://github.com/openoms/raspiblitz)
+
 Der Raspberry Pi wurde seit seiner Einführung im Jahr 2012 mehr als 31 Millionen Mal verkauft. Jeder Raspberry Pi kann als Zweitcomputer für E-Mails und das Surfen im Internet dienen. Der wahre Spaß beginnt, wenn Sie Ihren Pi für Projekte verwenden, die von Robotern über Retro-Arcade-Automaten bis hin zu Heimmedienservern, Sicherheitskameras und so weiter reichen können.
 
 Sie können DietPi installieren, indem Sie die Schritt-für-Schritt-Anleitung [Startanleitung](../install/) befolgen.

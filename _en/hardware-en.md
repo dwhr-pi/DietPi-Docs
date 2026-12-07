@@ -13,6 +13,12 @@ Raspberry Pi 5 support was added in v9.1. DietPi v10.9 added images for Odroid C
 
 ## Raspberry Pi
 
+### Community projects and display troubleshooting
+
+- **Official Raspberry Pi touchscreen:** An older report describes a blank screen after boot while SSH kept working. The FKMS setting discussed there applied to an earlier graphics stack. On a current system, check the exact display model, connector and driver against the current DietPi configuration. [DietPi forum report](https://dietpi.com/forum/t/boots-to-black-screen-with-official-touchscreen-display/6502)
+- **1.3-inch OLED on Raspberry Pi 4B:** The thread describes an I²C status display. Enable I²C using `dietpi-config`, then choose the driver for the actual display controller. [DietPi community project](https://dietpi.com/forum/t/raspberry-4b-dietpi-1-3-oled-display/5576)
+- **RaspiBlitz:** The current project documentation describes the supported setup for a Bitcoin and Lightning node. The older DietPi route is a community approach. [Current RaspiBlitz docs](https://docs.raspiblitz.org/) · [Alternative platforms on GitHub](https://github.com/raspiblitz/raspiblitz/blob/dev/alternative.platforms/README.md) · [Historical openoms repository](https://github.com/openoms/raspiblitz)
+
 The Raspberry Pi has sold more than 31 million units since it launched in 2012. Any Raspberry Pi can serve as a secondary computer for email and web surfing. The real fun starts when you use your Pi for projects, which can range from robots to retro arcade machines to home media servers, security cameras and so on.
 
 You can install DietPi by following the step by step [Starting guide](../install/).

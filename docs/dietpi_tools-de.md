@@ -3,6 +3,16 @@ Beschreibung: Anleitungen zu den grundlegenden DietPi-Tools
 ---
 # DietPi-Tools
 
+## Installierte DietPi-Software und ihre Dokumentation finden
+
+Die Ausgabe von `dietpi-software list` zeigt den Katalog der lokal installierten DietPi-Version. Einträge mit `=2` sind installiert. Wenn ein Eintrag eine Dokumentations-URL enthält, erscheint sie in derselben Ausgabe.
+
+```sh
+dietpi-software list | grep ' =2'
+```
+
+Diese Abfrage ersetzt eine ältere statische Inventarliste aus den Projektunterlagen. Nutzen Sie für neue Installationen die Software-ID aus dem aktuellen Katalog. [Offizielle Anleitung zu DietPi-Software](https://dietpi.com/docs/dietpi_tools/software_installation/) · [Aktueller Softwarekatalog](https://dietpi.com/docs/software/)
+
 ## Neuerungen in DietPi
 
 - [DietPi-Display](https://dietpi.com/docs/dietpi_tools/system_configuration/#dietpi-display) stellt Konsolenauflösung und Drehung über KMS/DRM ein.
