@@ -1,10 +1,10 @@
 dev_addr: 127.0.0.1:18436
-site_name: DietPi.com-Dokumentation
+site_name: DietPi Docs
 site_url:  https://dietpi.de/docs/
 site_description: Offizielle Dokumentationsseiten für DietPi OS
 site_author: DietPi.com Team
 copyright: Copyright &copy; 2022 DietPi.com | Dokumentation verteilt unter <a target="_blank"
-           href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+           href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><br>Made for <a href="https://dietpi.com/">DietPi</a>
 
 repo_name: DietPi-Docs
 repo_url: https://github.com/DWHR-Pi/DietPi-Docs
@@ -96,6 +96,8 @@ plugins:
     #- assets/javascripts/custom.js
 
 extra:
+  reference_url: https://dietpi.com/docs/
+  generator: false
   alternate:
     - name: English
       link: /docs/en/index-en/
@@ -114,6 +116,10 @@ extra:
 
 extra_css:
 - assets/stylesheets/custom.css
+- assets/history.css
+
+extra_javascript:
+- assets/history.js
 
 nav:
 - Start:
@@ -235,6 +241,7 @@ nav:
   # Die erste Datei "socialmedia-de.md" wird hinzugefügt, ansonsten springt in manchen Browsern ein Klick auf "Community" direkt zum ersten Eintrag
   # Das war der Fall, dass ein Klick direkt auf die Github-Seite gesprungen ist. (Dann verlassen Sie unsere geniale Seite dietpi.com/docs...) :-)
   - Soziale Medien: socialmedia-de.md
+  - Unterstützen: unterstuetzen.md
   - DietPi-GitHub-Seite: https://github.com/MichaIng/DietPi
   - DietPi-Blogseite: https://dietpi.com/blog/
   - Probleme melden: https://github.com/MichaIng/DietPi/issues

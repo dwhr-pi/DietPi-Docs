@@ -1,1 +1,9 @@
 {% extends 'main-' ~ config.theme.language ~ '.html' %}
+
+{% block htmltitle %}
+  {% if page and page.file.src_uri in ("index-de.md", "index-en.md") %}
+    <title>{{ config.site_name | e }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

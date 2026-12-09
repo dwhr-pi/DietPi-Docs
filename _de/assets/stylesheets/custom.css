@@ -3,12 +3,11 @@
     --md-accent-fg-color: #9ccc00;
     --md-primary-fg-color: #7b952f;
     --md-primary-fg-color--dark: #164046;
+    --dietpi-header-background: #9ccc00;
+    --dietpi-footer-navigation: #c8e86c;
+    --dietpi-header-foreground: #000;
+    --dietpi-header-hover: #164046;
 }
-
-:root>* {
-    --md-footer-bg-color: #9ccc00;
-    --md-footer-bg-color--dark: #164046;
-}	
 
 @media screen and (max-width: 76.1875em) {
     .md-nav--primary .md-nav__title {
@@ -30,28 +29,29 @@
 
 .md-banner a {
     color: #fff;
+    font-size: 14.4px;
 }
 
 /* Header */
 
 .md-header {
-    background-color: #9ccc00;
-    color: #000;
+    background-color: var(--dietpi-header-background);
+    color: var(--dietpi-header-foreground);
 }
 
 .md-header a:is(:focus,:hover) {
-    color: #164046;
+    color: var(--dietpi-header-hover);
 }
 
 /* Primary navigation */
 
 .md-tabs {
-    background-color: #9ccc00;
-    color: #000;
+    background-color: var(--dietpi-header-background);
+    color: var(--dietpi-header-foreground);
 }
 
 .md-tabs a:is(:focus,:hover) {
-    color: #164046;
+    color: var(--dietpi-header-hover);
 }
 
 /* Tables */
@@ -71,19 +71,54 @@
 }
 
 /* Footer */
-
 .md-footer {
-    color: #000;
-}
-
-.md-footer__inner a:is(:focus,:hover) {
-    color: #164046;
+    background-color: var(--dietpi-footer-navigation);
+    color: var(--dietpi-header-foreground);
 }
 
 .md-footer-meta {
-    background-color: #164046;
+    background-color: var(--dietpi-header-background);
+    color: var(--dietpi-header-foreground);
 }
 
-.md-footer-meta a:is(:focus,:hover) {
-    color: #9ccc00 !important;
+.md-footer .md-footer__direction,
+.md-footer-meta .md-footer-copyright,
+.md-footer-meta .md-footer-copyright__highlight,
+.md-footer-meta.md-typeset .md-footer-copyright a,
+.md-footer-meta .md-social__link {
+    color: inherit;
+    opacity: 1;
+}
+
+.md-footer__link:hover,
+.md-footer-meta.md-typeset a:hover {
+    color: var(--dietpi-header-hover);
+    text-decoration: underline;
+}
+
+[data-md-color-scheme="slate"] {
+    --md-primary-fg-color: #b7d94b;
+    --md-accent-fg-color: #caed62;
+    --md-typeset-a-color: #b7d94b;
+    --dietpi-header-background: #283616;
+    --dietpi-footer-navigation: #45592a;
+    --dietpi-header-foreground: #f0f5e5;
+    --dietpi-header-hover: #e4ffa0;
+}
+
+.docs-source-links {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+}
+
+.docs-source-links .md-source {
+  flex: 1;
+  min-width: 0;
+}
+
+.docs-reference-link {
+  display: inline-flex;
+  flex: none;
+  padding: .3rem;
 }
