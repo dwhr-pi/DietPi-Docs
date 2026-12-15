@@ -1,3 +1,31 @@
+## Lokale Docs starten
+
+**Im Browser:** [Deutsch](http://127.0.0.1:18436/docs/index-de/) · [Englisch](http://127.0.0.1:18436/docs/en/index-en/)
+
+Der Windows-Desktoplink **Lokale Docs starten** startet die fünf Vorschauen und öffnet ihre Startseiten. Von diesem Repository aus lässt sich diese Vorschau einzeln starten:
+
+```powershell
+python .\scripts\start-local-docs.py --project dietpi
+```
+
+Alle Vorschauen starten und ihre Startseiten im Standardbrowser öffnen
+
+```powershell
+python .\scripts\start-local-docs.py --open
+```
+
+Der [gemeinsame Starter](scripts/start-local-docs.py) verwendet diese Befehle im jeweiligen Repo. Bereits erreichbare Vorschauen werden weiterverwendet.
+
+| Vorschau | Startbefehl | Port |
+| --- | --- | --- |
+| DietPi Docs | Unter WSL Ubuntu `~/.cache/dietpi-docs-preview/bin/python scripts/serve.py` | 18436 |
+| Raspberry Pi Docs | Unter WSL Ubuntu `~/.cache/pi-docs-preview/bin/python scripts/serve.py` | 18437 |
+| Debian-Referenz | Unter Windows `powershell -NoProfile -ExecutionPolicy Bypass -File .\serve.ps1` | 18435 |
+| GOD Docs | Unter Windows `python build.py`, dann `python -m http.server 8766 --bind 127.0.0.1 --directory dist` | 8766 |
+| ZenTrader AI Docs | Unter Windows `python -m mkdocs serve` im Repo `ZenTrade_AI` mit einer MkDocs-Umgebung | 18440 |
+
+Die Startprotokolle stehen unter `%LOCALAPPDATA%\Docs-Start`. ZenTrader AI stellt hier nur seine Dokumentation bereit.
+
 <h1 align="center"><img src="https://raw.githubusercontent.com/MichaIng/DietPi-Website/master/images/dietpi-logo_180x180.png" alt="DietPi-Logo" width="180" height="180" loading="faul"></h1>
 <p align="center">
 <b>Leichtgewichtige Gerechtigkeit für Ihren Einplatinencomputer!</b>
