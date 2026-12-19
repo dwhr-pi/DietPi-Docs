@@ -1,5 +1,7 @@
 ## Lokale Docs starten
 
+**Windows-Einzelstart:** Doppelklick auf [start-docs.cmd](start-docs.cmd) oder auf die Desktop-Verknüpfung **DietPi Docs starten**. Zum Anpassen der Startdatei: Rechtsklick auf start-docs.cmd und Bearbeiten. Die gemeinsame Python-Startlogik liegt im Nachbar-Repository DietPi-Docs. Eine neue Desktop-Verknüpfung erstellst du per Rechtsklick auf start-docs.cmd → Senden an → Desktop (Verknüpfung erstellen). Beim Start prüft der gemeinsame Starter die erreichbaren Sprachfassungen und deren Favicons. Das Prüfprotokoll liegt unter `%LOCALAPPDATA%/Docs-Start`.
+
 **Im Browser:** [Deutsch](http://127.0.0.1:18436/docs/index-de/) · [Englisch](http://127.0.0.1:18436/docs/en/index-en/)
 
 Der Windows-Desktoplink **Lokale Docs starten** startet die fünf Vorschauen und öffnet ihre Startseiten. Von diesem Repository aus lässt sich diese Vorschau einzeln starten:

@@ -36,7 +36,7 @@ theme:
   features:
   - navigation.tabs
   #logo: assets/images/logo.png
-  favicon: https://dietpi.com/favicon.ico
+  favicon: assets/images/logo.png
 
 markdown_extensions:
 - markdown.extensions.admonition # Hervorgehobene Warn-/Infobloecke
